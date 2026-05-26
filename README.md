@@ -1,16 +1,114 @@
-# React + Vite
+# Book Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Book Management System that allows users to:
 
-Currently, two official plugins are available:
+- View books
+- Add new books
+- Edit existing books
+- Delete books
+- Search books by title or author
+- Filter books by genre
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application uses MockAPI for backend CRUD operations.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Tech Stack
 
-## Expanding the ESLint configuration
+- React + Vite
+- Axios
+- React Icons
+- MockAPI
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# Features
+
+- CRUD Operations
+- Search Functionality
+- Genre Filter
+- Responsive UI
+- API Integration
+- Loading State
+- Error Handling
+
+---
+
+# Project Setup
+
+## Clone Repository
+
+```bash
+git clone https://github.com/Sanika-Shelake/book-management-system.git
+```
+
+## Navigate to Project
+
+```bash
+cd book-management-system
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Start Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+# API Used
+
+MockAPI Endpoint:
+
+```text
+https://6a15430891ff9a63de07bf39.mockapi.io/books
+```
+
+---
+
+# Live Demo
+
+Deployment in progress.
+
+---
+
+# GitHub Repository
+
+https://github.com/Sanika-Shelake/book-management-system
+
+---
+
+# Project Structure
+
+```text
+book-management-system/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── BookCard.jsx
+│   │   ├── BookForm.jsx
+│   │   ├── SearchFilter.jsx
+│   │   ├── LoadingSpinner.jsx
+│   │   └── ErrorMessage.jsx
+│   │
+│   ├── assets/
+│   │
+│   ├── api.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── App.css
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
