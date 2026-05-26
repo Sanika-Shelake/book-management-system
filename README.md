@@ -75,7 +75,7 @@ https://6a15430891ff9a63de07bf39.mockapi.io/books
 
 # Live Demo
 
-https://book-management-system-gamma-sandy.vercel.app/
+https://vercel.com/sanika-s-projects5/book-management-system
 
 
 # GitHub Repository
